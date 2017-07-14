@@ -103,3 +103,6 @@
 
 ** 使い方のコツ
    バッテリーの消費を抑えたり，必要なときだけ画面の内容をキャストするために，GoIV の Pause/Start を適宜切り替えます．切り替えは，Android のシステムの通知のところから，かんたんに行えます．
+
+** Special Thanks
+   [[https://github.com/farkam135/GoIV][GoIV Project]]   
