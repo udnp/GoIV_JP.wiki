@@ -82,7 +82,7 @@
      4. リーダーの調査結果に合わせて GoIV 🇯🇵 アプリの [Appraisal Refining] の項目にチェックします．キャスト方式の場合は，リーダーの調査結果に合わせて自動的にチェックされます
      5. GoIV 🇯🇵 アプリで [CHECK IV] ボタンを実行します．
 
-*** ■クリップボードに個体値の計算結果をコピーする
+*** ■クリップボードに調べた個体値をコピーする
     GoIV 🇯🇵 アプリの設定画面で [Optional GoIV features] - [Copy smart nickname to clipboard] を有効にすると，個体値を調べたときに自動でクリップボードにコピーされるようになります．
 
     クリップボードにコピーされる内容は， [Optional GoIV features] - [Edit copy to clipboard] で編集できます．
