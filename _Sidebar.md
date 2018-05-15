@@ -6,5 +6,5 @@
  * [必要な権限](https://github.com/udnp/GoIV_JP/wiki#必要な権限)
  * [インストール](https://github.com/udnp/GoIV_JP/wiki#インストール)
  * [セットアップ](https://github.com/udnp/GoIV_JP/wiki#セットアップ)
- * [使い方](https://github.com/udnp/GoIV_JP/wiki#使い方)
- * [使い方のコツ](https://github.com/udnp/GoIV_JP/wiki#使い方のコツ)
+ * [使い方](https://github.com/udnp/GoIV_JP/wiki/HowToUse#使い方)
+ * [使い方のコツ](https://github.com/udnp/GoIV_JP/wiki/HowToUse#使い方のコツ)
