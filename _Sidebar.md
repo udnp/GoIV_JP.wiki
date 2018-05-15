@@ -3,7 +3,7 @@
  * [免責](https://github.com/udnp/GoIV_JP/wiki#免責)
  * [動作対応環境](https://github.com/udnp/GoIV_JP/wiki#動作対応環境)
  * [特徴](https://github.com/udnp/GoIV_JP/wiki#特徴)
- * [必要な権限](https://github.com/udnp/GoIV_JP/wiki#必要な権限)
+ * [必要な権限](https://github.com/udnp/GoIV_JP/wiki/必要な権限)
  * [インストール](https://github.com/udnp/GoIV_JP/wiki#インストール)
  * [セットアップ](https://github.com/udnp/GoIV_JP/wiki#セットアップ)
  * [使い方](https://github.com/udnp/GoIV_JP/wiki/HowToUse#使い方)
