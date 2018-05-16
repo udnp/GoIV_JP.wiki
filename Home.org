@@ -43,6 +43,9 @@
    [[https://user-images.githubusercontent.com/17121615/40064696-0a60f2ce-589b-11e8-9b44-dc1ebbab1e00.png]]
 
 
+** 必要とする権限
+   [[https://github.com/udnp/GoIV_JP/wiki/必要な権限][コチラ]] をご確認ください．
+
 ** インストール
    1. [[https://github.com/udnp/GoIV_JP/wiki/必要な権限][GoIV 🇯🇵 アプリが必要とする権限]] を確認します．
    2. GoIV 🇯🇵 アプリの APK ファイルをダウンロードしてインストールするために，Android システム設定のセキュリティ項目で，[提供元不明のアプリ] のインストールを「一時的に」許可します．
