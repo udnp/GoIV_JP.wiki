@@ -8,4 +8,3 @@
  * [インストール](https://github.com/udnp/GoIV_JP/wiki/インストールとセットアップ#インストール)
  * [セットアップ](https://github.com/udnp/GoIV_JP/wiki/インストールとセットアップ#セットアップ)
  * [使い方](https://github.com/udnp/GoIV_JP/wiki/使い方)
- * [使い方のコツ](https://github.com/udnp/GoIV_JP/wiki/使い方#使い方のコツ)
