@@ -1,7 +1,8 @@
 * GoIV 🇯🇵
   GoIV 🇯🇵 は，海外のオープンソースで開発されている便利な個体値計算アプリを改造して，日本語版の Pokémon GO でも利用できるようにしています．
 
-  [[https://user-images.githubusercontent.com/17121615/28158383-7dd789b8-67f4-11e7-932e-58ed4b661f84.gif][https://user-images.githubusercontent.com/17121615/28158383-7dd789b8-67f4-11e7-932e-58ed4b661f84.gif]]
+  [[https://user-images.githubusercontent.com/17121615/40104054-44fdf56e-592a-11e8-96f9-a137433f4c20.gif]]
+
 
   本家の開発元は，[[https://github.com/farkam135/GoIV][コチラ]]．
 
