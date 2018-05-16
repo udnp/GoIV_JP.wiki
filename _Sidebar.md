@@ -4,6 +4,7 @@
  * [動作対応環境](https://github.com/udnp/GoIV_JP/wiki#動作対応環境)
  * [特徴](https://github.com/udnp/GoIV_JP/wiki#特徴)
  * [必要な権限](https://github.com/udnp/GoIV_JP/wiki/必要な権限)
+ * [動作原理とプライバシーおよびバッテリー消費の注意](https://github.com/udnp/GoIV_JP/wiki/動作原理とプライバシーおよびバッテリー消費の注意)
  * [インストール](https://github.com/udnp/GoIV_JP/wiki#インストール)
  * [セットアップ](https://github.com/udnp/GoIV_JP/wiki#セットアップ)
  * [使い方](https://github.com/udnp/GoIV_JP/wiki/使い方)
