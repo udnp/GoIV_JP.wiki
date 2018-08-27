@@ -8,3 +8,5 @@
 ## 識別速度改善 v0.0.8 vs v0.0.7
 
 左: v0.0.8，右: v0.0.7
+
+![quick_iv-pr974-vs-v510](https://user-images.githubusercontent.com/17121615/44652269-73053380-aa26-11e8-8bed-14bfbe250cbe.gif)
