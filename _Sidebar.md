@@ -10,5 +10,6 @@
  * [インストール](https://github.com/udnp/GoIV_JP/wiki/インストールとセットアップ#インストール)
  * [セットアップ](https://github.com/udnp/GoIV_JP/wiki/インストールとセットアップ#セットアップ)
  * [使い方](https://github.com/udnp/GoIV_JP/wiki/使い方)
- * [競合アプリとの比較](https://github.com/udnp/GoIV_JP/wiki/比較)
+ * [DEMO](https://github.com/udnp/GoIV_JP/wiki/比較)
+   * [Poke Genie との個体値表示時間比較](https://github.com/udnp/GoIV_JP/wiki/DEMO#poke-genie-との個体値表示時間比較)
  * [フィードバック](https://github.com/udnp/GoIV_JP/wiki/Feedback)
