@@ -4,3 +4,7 @@
 左: GoIV 🇯🇵 v0.0.2，右: Poke Genie v1.9.5 (機種 : Xperia X Compact, Android 7.1)
 
 ![result-time-goiv-vs-genie](https://user-images.githubusercontent.com/17121615/40109057-844c0f46-5937-11e8-9f31-dde3c293a5ed.gif)
+
+## 識別速度改善 v0.0.8 vs v0.0.7
+
+左: v0.0.8，右: v0.0.7
